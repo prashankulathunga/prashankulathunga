@@ -3,13 +3,13 @@
   <table align="center" width="600" cellpadding="16">
     <tr>
       <td align="center">
-        <p>
+        <p  align="center">
           Focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, Linux, automation and building reliable, scalable applications.
         </p>
       </td>
     </tr>
     <tr>
-      <td>
+      <td align="center">
          <p align="center">
        <p align="center">
       <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,spring,docker,aws,linux&theme=dark&perline=8" />
