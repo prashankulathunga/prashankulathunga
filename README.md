@@ -4,7 +4,7 @@
      <tr>
       <td align="center">
         <p  align="center">
-          Focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, Linux, automation and building reliable, scalable applications.
+          Focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, JavaScript, automation and building reliable, scalable applications for next world.
         </p>
       </td>
     </tr>
