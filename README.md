@@ -16,5 +16,9 @@
       </td>
     </tr>
   </table>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/prashankulathunga/">
+    LinkedIn
+  </a>
+</p>
 </div>
