@@ -5,7 +5,7 @@
       <td align="center">
          <p align="center">
        <p align="center">
-      <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,spring,docker,aws,linux&theme=dark&perline=8" />
+      <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,spring,git,docker,aws,linux&theme=dark&perline=9" />
       </p>
         </p>
       </td>
