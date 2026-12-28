@@ -10,7 +10,7 @@
     <tr>
       <td align="center">
         <p>
-          Backend development with Python, Java and JavaScript. Interested in Linux, Docker, AWS, automation and building reliable applications.
+          Software developer focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, Linux, automation and building reliable, scalable applications.
         </p>
         <p>
         <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=white" />
