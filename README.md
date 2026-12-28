@@ -4,7 +4,7 @@
     <tr>
       <td align="center">
         <p>
-          Software developer focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, Linux, automation and building reliable, scalable applications.
+          Focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, Linux, automation and building reliable, scalable applications.
         </p>
       </td>
     </tr>
