@@ -1,20 +1,18 @@
 <div align="center">
 
   <table align="center" width="600" cellpadding="16">
-     <tr>
+    <tr>
       <td align="center">
-        <p  align="center">
-          Focused on backend engineering, cloud infrastructure and DevOps, with an emphasis on Python, Java, JavaScript, automation and building reliable, scalable applications for next world.
+        <p>
+          Focused on backend engineering, cloud infrastructure and DevOps.
+          Building reliable, scalable applications with Python, Java,
+          JavaScript and automation.
         </p>
       </td>
     </tr>
     <tr>
       <td align="center">
-         <p align="center">
-       <p align="center">
-      <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,spring,git,docker,aws,linux&theme=dark&perline=9" />
-      </p>
-        </p>
+        <img src="https://skillicons.dev/icons?i=py,java,js,fastapi,spring,git,docker,aws,linux&theme=dark&perline=9" />
       </td>
     </tr>
   </table>
