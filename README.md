@@ -1,11 +1,5 @@
 <div align="center">
 
-  <p>
-    <img align="center"
-         src="https://github-readme-streak-stats.herokuapp.com/?user=prashankulathunga"
-         alt="GitHub Streak" />
-  </p>
-
   <table align="center" width="600" cellpadding="16">
     <tr>
       <td align="center">
