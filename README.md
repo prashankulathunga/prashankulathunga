@@ -6,7 +6,7 @@
         <p>
           Focused on backend engineering, cloud infrastructure and DevOps.
           Building reliable, scalable applications with Python, Java,
-          JavaScript and automation. <a href="https://www.linkedin.com/in/prashankulathunga/"> Connect </a>
+          JavaScript and automation. | <a href="https://www.linkedin.com/in/prashankulathunga/"> Connect </a>
   </a>
         </p>
       </td>
