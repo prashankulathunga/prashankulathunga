@@ -11,10 +11,6 @@
     automation, and modern technologies.
   </p>
 
-  <br/>
-
-   <p>
-    <small><i>"Nothing is impossible; the word itself says, 'I'm possible!'"</i></small>
-  </p>
-
+   <em>"Nothing is impossible; the word itself says, 'I'm possible!'"</em>
+   
 </div>
