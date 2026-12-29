@@ -10,7 +10,5 @@
     Building reliable, scalable applications through backend engineering,
     automation, and modern technologies.
   </p>
-
-   <em>"Nothing is impossible; the word itself says, 'I'm possible!'"</em>
    
 </div>
